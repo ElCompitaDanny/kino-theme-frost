@@ -1,0 +1,392 @@
+{
+  "id": "theme-frost",
+  "name": "Frost",
+  "version": "1.0.0",
+  "apiVersion": 26,
+  "entry": "plugin.js",
+  "icon": "icon.png",
+  "description": "Frost: un tema claro blanco hielo y azul acero para Kino (modo claro diurno, tarjetas blancas nítidas, acentos azul acero #026AA7 y #0EA5E9, foco luminoso, héroe enmarcado y riel flotante, logo propio) / A daylight ice-white and steel-blue light Kino app theme, Apple TV+ Light & YouTube Light-inspired. Unofficial.",
+  "author": "ElCompitaDanny",
+  "hosts": [],
+  "categories": [
+    "themes"
+  ],
+  "appThemes": [
+    {
+      "id": "frost",
+      "name": {
+        "es": "Frost",
+        "en": "Frost"
+      },
+      "colors": {
+        "accent": "#026AA7",
+        "onAccent": "#FFFFFF",
+        "background": "#F2F5F9",
+        "surface": "#FFFFFF",
+        "surfaceHigh": "#E6ECF3",
+        "textPrimary": "#0F172A",
+        "textSecondary": "#475569",
+        "focus": "#0F172A",
+        "onFocus": "#FFFFFF",
+        "outline": "#CBD5E1",
+        "railPanel": "#F8FAFC",
+        "scrim": "#0F172A",
+        "border": "#DCE4EE",
+        "success": "#16A34A",
+        "warning": "#D97706",
+        "error": "#DC2626",
+        "favorite": "#0284C7"
+      },
+      "background": {
+        "type": "gradient",
+        "colors": [
+          "#F8FAFC",
+          "#F0F4F8",
+          "#E2E8F0"
+        ],
+        "angle": 165
+      },
+      "shape": {
+        "cardRadius": 12,
+        "channelRadius": 12,
+        "buttonRadius": 16,
+        "chipRadius": 18,
+        "dialogRadius": 16,
+        "inputRadius": 16,
+        "dialogBorder": 1,
+        "menuBorder": 1,
+        "headerBorder": 1,
+        "cardBorder": 1,
+        "panelBorder": 1,
+        "heroRadius": 14,
+        "railItemRadius": 12
+      },
+      "typography": {
+        "scale": 1.0,
+        "titleScale": 1.06,
+        "bodyScale": 1.0
+      },
+      "elevation": {
+        "cardShadow": 0.22,
+        "dialogShadow": 0.45,
+        "heroScrim": 0.84
+      },
+      "motion": {
+        "focusZoom": 1.08,
+        "crossfadeMs": 220,
+        "heroDrift": "on"
+      },
+      "player": {
+        "buttonScale": 1.0,
+        "playButtonScale": 1.14,
+        "seekBarScale": 1.15,
+        "labelScale": 1.0,
+        "buttonShape": "pill"
+      },
+      "experience": "full",
+      "pluginColors": "respect",
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#026AA7",
+            "#0369A1",
+            "#0284C7",
+            "#1D4ED8"
+          ]
+        },
+        "shape.cardRadius": {
+          "min": 4,
+          "max": 18
+        },
+        "typography.scale": {
+          "min": 0.9,
+          "max": 1.12
+        },
+        "background": true
+      },
+      "style": {
+        "gloss": 0.35
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "surfaces": {
+        "button": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#0EA5E9",
+              "#026AA7"
+            ],
+            "angle": 180
+          },
+          "stroke": {
+            "width": 1.5,
+            "color": "#7DD3FC"
+          }
+        },
+        "buttonGhost": {
+          "fill": {
+            "type": "solid",
+            "color": "#E6ECF3"
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#CBD5E1"
+          }
+        },
+        "iconButton": {
+          "fill": {
+            "type": "solid",
+            "color": "#E6ECF3"
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#CBD5E1"
+          }
+        },
+        "navActive": {
+          "fill": {
+            "type": "solid",
+            "color": "#E0F2FE"
+          },
+          "stroke": {
+            "width": 1.5,
+            "color": "#0284C7"
+          },
+          "glow": {
+            "color": "#38BDF8",
+            "radius": 14,
+            "alpha": 0.35
+          }
+        },
+        "rail": {
+          "fill": {
+            "type": "solid",
+            "color": "#F8FAFC"
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#CBD5E1"
+          }
+        },
+        "card": {
+          "glow": {
+            "color": "#94A3B8",
+            "radius": 10,
+            "alpha": 0.22
+          }
+        },
+        "cardFocus": {
+          "stroke": {
+            "width": 2.5,
+            "color": "#0284C7"
+          },
+          "glow": {
+            "color": "#38BDF8",
+            "radius": 20,
+            "alpha": 0.42
+          }
+        },
+        "focus": {
+          "stroke": {
+            "width": 2,
+            "color": "#0F172A"
+          },
+          "glow": {
+            "color": "#38BDF8",
+            "radius": 14,
+            "alpha": 0.38
+          }
+        },
+        "hero": {
+          "stroke": {
+            "width": 1,
+            "color": "#CBD5E1"
+          }
+        },
+        "progress": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#38BDF8",
+              "#026AA7"
+            ],
+            "angle": 0
+          }
+        }
+      },
+      "tv": {
+        "layout": {
+          "hero": "framed",
+          "rail": "floating"
+        },
+        "shape": {
+          "heroRadius": 14,
+          "railItemRadius": 12
+        },
+        "surfaces": {
+          "rail": {
+            "fill": {
+              "type": "solid",
+              "color": "#F8FAFC"
+            },
+            "stroke": {
+              "width": 1,
+              "color": "#CBD5E1"
+            }
+          },
+          "navActive": {
+            "fill": {
+              "type": "solid",
+              "color": "#E0F2FE"
+            },
+            "stroke": {
+              "width": 1.5,
+              "color": "#0284C7"
+            },
+            "glow": {
+              "color": "#38BDF8",
+              "radius": 14,
+              "alpha": 0.35
+            }
+          },
+          "hero": {
+            "stroke": {
+              "width": 1,
+              "color": "#CBD5E1"
+            }
+          },
+          "cardFocus": {
+            "stroke": {
+              "width": 2.5,
+              "color": "#0284C7"
+            },
+            "glow": {
+              "color": "#38BDF8",
+              "radius": 20,
+              "alpha": 0.42
+            }
+          }
+        }
+      },
+      "phone": {
+        "shape": {
+          "cardRadius": 12,
+          "buttonRadius": 16
+        },
+        "surfaces": {
+          "button": {
+            "fill": {
+              "type": "gradient",
+              "colors": [
+                "#0EA5E9",
+                "#026AA7"
+              ],
+              "angle": 180
+            },
+            "stroke": {
+              "width": 1.5,
+              "color": "#7DD3FC"
+            }
+          },
+          "buttonGhost": {
+            "fill": {
+              "type": "solid",
+              "color": "#E6ECF3"
+            },
+            "stroke": {
+              "width": 1,
+              "color": "#CBD5E1"
+            }
+          },
+          "iconButton": {
+            "fill": {
+              "type": "solid",
+              "color": "#E6ECF3"
+            },
+            "stroke": {
+              "width": 1,
+              "color": "#CBD5E1"
+            }
+          },
+          "navActive": {
+            "fill": {
+              "type": "solid",
+              "color": "#E0F2FE"
+            },
+            "stroke": {
+              "width": 1.5,
+              "color": "#0284C7"
+            },
+            "glow": {
+              "color": "#38BDF8",
+              "radius": 12,
+              "alpha": 0.32
+            }
+          },
+          "card": {
+            "glow": {
+              "color": "#94A3B8",
+              "radius": 8,
+              "alpha": 0.2
+            }
+          },
+          "progress": {
+            "fill": {
+              "type": "gradient",
+              "colors": [
+                "#38BDF8",
+                "#026AA7"
+              ],
+              "angle": 0
+            }
+          }
+        }
+      },
+      "logo": {
+        "wordmark": {
+          "size": [
+            236,
+            80
+          ],
+          "paths": [
+            {
+              "d": "M 38 14 Q 62 14 62 38 Q 62 62 38 62 Q 14 62 14 38 Q 14 14 38 14 Z M 38 22 Q 22 22 22 38 Q 22 54 38 54 Q 54 54 54 38 Q 54 22 38 22 Z M 33 29 L 47 38 L 33 47 Z",
+              "fill": "#0284C7"
+            },
+            {
+              "d": "M 78 16 H 88 V 42 L 102 30 H 113 L 97 44 L 114 62 H 102 L 88 47 V 62 H 78 Z M 120 30 H 130 V 62 H 120 Z",
+              "fill": "textPrimary"
+            },
+            {
+              "d": "M 142 62 V 30 H 152 V 34 Q 157 29 164 29 Q 176 29 176 42 V 62 H 166 V 44 Q 166 37 159 37 Q 152 37 152 45 V 62 Z M 204 29.5 Q 220.5 29.5 220.5 46 Q 220.5 62.5 204 62.5 Q 187.5 62.5 187.5 46 Q 187.5 29.5 204 29.5 Z M 204 38 Q 196 38 196 46 Q 196 54 204 54 Q 212 54 212 46 Q 212 38 204 38 Z",
+              "fill": "textPrimary"
+            },
+            {
+              "d": "M 125 15.5 Q 130 15.5 130 20.5 Q 130 25.5 125 25.5 Q 120 25.5 120 20.5 Q 120 15.5 125 15.5 Z",
+              "fill": "#0EA5E9"
+            }
+          ]
+        },
+        "mark": {
+          "size": [
+            64,
+            64
+          ],
+          "paths": [
+            {
+              "d": "M 32 4 Q 60 4 60 32 Q 60 60 32 60 Q 4 60 4 32 Q 4 4 32 4 Z M 32 12 Q 12 12 12 32 Q 12 52 32 52 Q 52 52 52 32 Q 52 12 32 12 Z",
+              "fill": "#0284C7"
+            },
+            {
+              "d": "M 22 18 H 28 V 31 L 39 18 H 46 L 34 32 L 47 46 H 39 L 28 34 V 46 H 22 Z",
+              "fill": "textPrimary"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
