@@ -1,7 +1,7 @@
 {
   "id": "theme-frost",
   "name": "Frost",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
@@ -27,7 +27,7 @@
         "textPrimary": "#0F172A",
         "textSecondary": "#475569",
         "focus": "#0F172A",
-        "onFocus": "#0F172A",
+        "onFocus": "#FFFFFF",
         "outline": "#CBD5E1",
         "railPanel": "#F8FAFC",
         "scrim": "#0F172A",
@@ -149,11 +149,11 @@
         "navActive": {
           "fill": {
             "type": "solid",
-            "color": "#E0F2FE"
+            "color": "#026AA7"
           },
           "stroke": {
             "width": 1.5,
-            "color": "#0284C7"
+            "color": "#38BDF8"
           },
           "glow": {
             "color": "#38BDF8",
@@ -240,11 +240,11 @@
           "navActive": {
             "fill": {
               "type": "solid",
-              "color": "#E0F2FE"
+              "color": "#026AA7"
             },
             "stroke": {
               "width": 1.5,
-              "color": "#0284C7"
+              "color": "#38BDF8"
             },
             "glow": {
               "color": "#38BDF8",
@@ -314,11 +314,11 @@
           "navActive": {
             "fill": {
               "type": "solid",
-              "color": "#E0F2FE"
+              "color": "#026AA7"
             },
             "stroke": {
               "width": 1.5,
-              "color": "#0284C7"
+              "color": "#38BDF8"
             },
             "glow": {
               "color": "#38BDF8",
