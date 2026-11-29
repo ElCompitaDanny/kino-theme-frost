@@ -27,7 +27,7 @@
         "textPrimary": "#0F172A",
         "textSecondary": "#475569",
         "focus": "#0F172A",
-        "onFocus": "#FFFFFF",
+        "onFocus": "#0F172A",
         "outline": "#CBD5E1",
         "railPanel": "#F8FAFC",
         "scrim": "#0F172A",
