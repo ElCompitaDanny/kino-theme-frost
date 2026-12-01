@@ -1,11 +1,11 @@
 {
   "id": "theme-frost",
   "name": "Frost",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
-  "description": "Frost: un tema claro blanco hielo y azul acero para Kino (modo claro diurno, tarjetas blancas nítidas, acentos azul acero #026AA7 y #0EA5E9, foco luminoso, héroe enmarcado y riel flotante, logo propio) / A daylight ice-white and steel-blue light Kino app theme, Apple TV+ Light & YouTube Light-inspired. Unofficial.",
+  "description": "Frost: tema claro blanco hielo y vidrio esmerilado inspirado en Apple TV+ Light con tarjetas nítidas, acentos azul acero #026AA7 y logotipo Apple kino+. No oficial. / Frost: ice-white & frosted-glass light theme inspired by Apple TV+ Light with #026AA7 accents and Apple kino+ logo. Unofficial.",
   "author": "ElCompitaDanny",
   "hosts": [],
   "categories": [
@@ -47,23 +47,23 @@
         "angle": 165
       },
       "shape": {
-        "cardRadius": 12,
-        "channelRadius": 12,
-        "buttonRadius": 16,
-        "chipRadius": 18,
-        "dialogRadius": 16,
-        "inputRadius": 16,
+        "cardRadius": 16,
+        "channelRadius": 16,
+        "buttonRadius": 22,
+        "chipRadius": 20,
+        "dialogRadius": 22,
+        "inputRadius": 14,
         "dialogBorder": 1,
         "menuBorder": 1,
         "headerBorder": 1,
         "cardBorder": 1,
         "panelBorder": 1,
-        "heroRadius": 14,
-        "railItemRadius": 12
+        "heroRadius": 22,
+        "railItemRadius": 14
       },
       "typography": {
         "scale": 1.0,
-        "titleScale": 1.06,
+        "titleScale": 1.07,
         "bodyScale": 1.0
       },
       "elevation": {
@@ -73,7 +73,7 @@
       },
       "motion": {
         "focusZoom": 1.08,
-        "crossfadeMs": 220,
+        "crossfadeMs": 230,
         "heroDrift": "on"
       },
       "player": {
@@ -86,17 +86,9 @@
       "experience": "full",
       "pluginColors": "respect",
       "adjustable": {
-        "colors.accent": {
-          "swatches": [
-            "#026AA7",
-            "#0369A1",
-            "#0284C7",
-            "#1D4ED8"
-          ]
-        },
         "shape.cardRadius": {
-          "min": 4,
-          "max": 18
+          "min": 6,
+          "max": 20
         },
         "typography.scale": {
           "min": 0.9,
@@ -227,8 +219,8 @@
           "rail": "floating"
         },
         "shape": {
-          "heroRadius": 14,
-          "railItemRadius": 12
+          "heroRadius": 22,
+          "railItemRadius": 14
         },
         "surfaces": {
           "rail": {
@@ -292,8 +284,8 @@
       },
       "phone": {
         "shape": {
-          "cardRadius": 12,
-          "buttonRadius": 16
+          "cardRadius": 16,
+          "buttonRadius": 22
         },
         "surfaces": {
           "button": {
@@ -367,25 +359,29 @@
       "logo": {
         "wordmark": {
           "size": [
-            236,
-            80
+            246,
+            76
           ],
           "paths": [
             {
-              "d": "M 38 14 Q 62 14 62 38 Q 62 62 38 62 Q 14 62 14 38 Q 14 14 38 14 Z M 38 22 Q 22 22 22 38 Q 22 54 38 54 Q 54 54 54 38 Q 54 22 38 22 Z M 33 29 L 47 38 L 33 47 Z",
-              "fill": "#0284C7"
-            },
-            {
-              "d": "M 78 16 H 88 V 42 L 102 30 H 113 L 97 44 L 114 62 H 102 L 88 47 V 62 H 78 Z M 120 30 H 130 V 62 H 120 Z",
+              "d": "M 34 11 Q 39 11 40 16 Q 35 21 30 20 Q 29 14 34 11 Z M 29 22 C 34 22 37 24.5 41 24.5 C 44.5 24.5 47 22.5 49 24.5 C 44 28 43 34 45 39.5 C 46.5 43.5 50 45.5 51 46 C 49.5 51 46.5 56 43 59.5 C 40.5 62 38 62 35 60.5 C 32.5 59.2 30 59.2 27.5 60.5 C 24.5 62 22 62 19.5 59.5 C 14.5 54.5 11 45.5 11 37 C 11 27.5 17 22 23.5 22 C 26.5 22 27.5 23.2 29 22 Z",
               "fill": "textPrimary"
             },
             {
-              "d": "M 142 62 V 30 H 152 V 34 Q 157 29 164 29 Q 176 29 176 42 V 62 H 166 V 44 Q 166 37 159 37 Q 152 37 152 45 V 62 Z M 204 29.5 Q 220.5 29.5 220.5 46 Q 220.5 62.5 204 62.5 Q 187.5 62.5 187.5 46 Q 187.5 29.5 204 29.5 Z M 204 38 Q 196 38 196 46 Q 196 54 204 54 Q 212 54 212 46 Q 212 38 204 38 Z",
+              "d": "M 58 15 H 67.5 V 38.5 L 81 26 H 92.5 L 77.5 39.5 L 93.5 61 H 81.5 L 67.5 42 V 61 H 58 Z",
               "fill": "textPrimary"
             },
             {
-              "d": "M 125 15.5 Q 130 15.5 130 20.5 Q 130 25.5 125 25.5 Q 120 25.5 120 20.5 Q 120 15.5 125 15.5 Z",
-              "fill": "#0EA5E9"
+              "d": "M 103.5 14 Q 109 14 109 19 Q 109 24 103.5 24 Q 98 24 98 19 Q 98 14 103.5 14 Z M 98.5 27 H 108.5 V 61 H 98.5 Z M 118 61 V 27 H 127.5 V 31.5 Q 132 26 140 26 Q 152.5 26 152.5 39.5 V 61 H 143 V 41 Q 143 34 135.5 34 Q 128 34 128 41.5 V 61 Z",
+              "fill": "textPrimary"
+            },
+            {
+              "d": "M 179.5 26 Q 198 26 198 44 Q 198 62 179.5 62 Q 161 62 161 44 Q 161 26 179.5 26 Z M 179.5 34 Q 170.5 34 170.5 44 Q 170.5 54 179.5 54 Q 188.5 54 188.5 44 Q 188.5 34 179.5 34 Z",
+              "fill": "textPrimary"
+            },
+            {
+              "d": "M 218.5 29 H 224.5 V 40 H 235.5 V 46 H 224.5 V 57 H 218.5 V 46 H 207.5 V 40 H 218.5 Z",
+              "fill": "#026AA7"
             }
           ]
         },
@@ -396,12 +392,12 @@
           ],
           "paths": [
             {
-              "d": "M 32 4 Q 60 4 60 32 Q 60 60 32 60 Q 4 60 4 32 Q 4 4 32 4 Z M 32 12 Q 12 12 12 32 Q 12 52 32 52 Q 52 52 52 32 Q 52 12 32 12 Z",
-              "fill": "#0284C7"
+              "d": "M 30 9 Q 35 9 36 14 Q 31 19 26 18 Q 25 12 30 9 Z M 25 20 C 30 20 33 22.5 37 22.5 C 40 22.5 42.5 20.5 44.5 22.5 C 40 26 39 32 41 37 C 42.5 41 45.5 43 46.5 43.5 C 45 48.5 42 53 38.5 56.5 C 36 59 33.5 59 31 57.5 C 28.5 56.2 26 56.2 23.5 57.5 C 21 59 18.5 59 16 56.5 C 11 51.5 8 42.5 8 34.5 C 8 25.5 13.5 20 20 20 C 22.5 20 23.5 21.2 25 20 Z",
+              "fill": "textPrimary"
             },
             {
-              "d": "M 22 18 H 28 V 31 L 39 18 H 46 L 34 32 L 47 46 H 39 L 28 34 V 46 H 22 Z",
-              "fill": "textPrimary"
+              "d": "M 51 24 H 55.5 V 30.5 H 62 V 35 H 55.5 V 41.5 H 51 V 35 H 44.5 V 30.5 H 51 Z",
+              "fill": "#026AA7"
             }
           ]
         }
