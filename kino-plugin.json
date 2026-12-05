@@ -1,7 +1,7 @@
 {
   "id": "theme-frost",
   "name": "Frost",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
@@ -25,7 +25,7 @@
         "surface": "#FFFFFF",
         "surfaceHigh": "#E6ECF3",
         "textPrimary": "#0F172A",
-        "textSecondary": "#475569",
+        "textSecondary": "#334155",
         "focus": "#026AA7",
         "onFocus": "#FFFFFF",
         "outline": "#CBD5E1",
@@ -198,8 +198,8 @@
         },
         "hero": {
           "stroke": {
-            "width": 1,
-            "color": "#CBD5E1"
+            "width": 1.5,
+            "color": "#94A3B8"
           }
         },
         "progress": {
@@ -223,6 +223,30 @@
           "railItemRadius": 14
         },
         "surfaces": {
+          "button": {
+            "fill": {
+              "type": "gradient",
+              "colors": [
+                "#0EA5E9",
+                "#026AA7"
+              ],
+              "angle": 180
+            },
+            "stroke": {
+              "width": 1.5,
+              "color": "#7DD3FC"
+            }
+          },
+          "buttonGhost": {
+            "fill": {
+              "type": "solid",
+              "color": "#E6ECF3"
+            },
+            "stroke": {
+              "width": 1,
+              "color": "#CBD5E1"
+            }
+          },
           "rail": {
             "fill": {
               "type": "solid",
@@ -250,8 +274,8 @@
           },
           "hero": {
             "stroke": {
-              "width": 1,
-              "color": "#CBD5E1"
+              "width": 1.5,
+              "color": "#94A3B8"
             }
           },
           "cardFocus": {
@@ -396,7 +420,7 @@
               "fill": "textPrimary"
             },
             {
-              "d": "M 51 24 H 55.5 V 30.5 H 62 V 35 H 55.5 V 41.5 H 51 V 35 H 44.5 V 30.5 H 51 Z",
+              "d": "M 51.5 23.5 H 56 V 30 H 62.5 V 34.5 H 56 V 41 H 51.5 V 34.5 H 45 V 30 H 51.5 Z",
               "fill": "#026AA7"
             }
           ]
